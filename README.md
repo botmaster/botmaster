@@ -11,25 +11,25 @@
 ## I live in Grenoble (french Alpes)
 <img src="https://openweathermap.org/img/wn/04n@2x.png" alt="">
 
-Currently, the weather is: **2**°C, **overcast clouds**.
-Today, the sun rises at 08:02 AM and sets at 04:55 PM
+Currently, the weather is: **0**°C, **broken clouds**.
+Today, the sun rises at 08:03 AM and sets at 04:55 PM
 
 Above are the last 8 pictures posted by <a href="https://bsky.app/profile/villedegrenoble.bsky.social" target="_blank"><img alt="" src="https://web-cdn.bsky.app/static/favicon-32x32.png" width="32"/> @villedegrenoble.bsky.social</a>
 
 <p style="display: flex; flex-wrap: wrap; gap: 20px;">
-        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreifsfgfi4oj24k7x5aqe2zgtvyou7twjoqqmpima2lkvviiizs54ve" alt="" width="200" style="object-fit: cover;"/>
-        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreigshmaoopjohdfhqf62lj4kurorchbta6brr6w6jipixxylmevdpe" alt="" width="200" style="object-fit: cover;"/>
-        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreifeoeql6tlmfsiria4lopdqtlojmrq4kmy4jfru4zz5lowthxomz4" alt="" width="200" style="object-fit: cover;"/>
-        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreid4pyzgfue3szedt2xzncasryvv44si5d6aaoqhgh77k7ryejzhra" alt="" width="200" style="object-fit: cover;"/>
-        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreibzqresvrdyf6ferbr36xscp25y2iwsa6a3jmljtkdsul5kbtbcxe" alt="" width="200" style="object-fit: cover;"/>
-        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreibo6z36njjh765jbn4fjpdllcguymwnc7wfubyzfa4a5on5karg2m" alt="" width="200" style="object-fit: cover;"/>
-        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreibprzpsr2qwchmxranvu5oxhpsfxgoivlupqev5ukmwxpes56f6ju" alt="" width="200" style="object-fit: cover;"/>
-        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreiejfc6z5ztrucmb5uqazivo5ygcpcqvxbyofwilvyarvpeicjrcuq" alt="" width="200" style="object-fit: cover;"/>
+        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreiejnuia7wylejnsby2ekd7tw3tkpezsehs6u53cwhqgqtirnbrbr4" alt="" width="200" style="object-fit: cover;"/>
+        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreicnxeavrcdsw2cat7cslzyq2y3f6taamd7tpegtik4iaxggggvlge" alt="" width="200" style="object-fit: cover;"/>
+        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreia37iv5tbspk52vbqkbpo27mq46n2qhrgsk7rn357n5gqlyx2nmqi" alt="" width="200" style="object-fit: cover;"/>
+        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreie7xq2txhlihmn27zqtfrar2v3c645kp2oxyq4wxxmg3hbfhecsiy" alt="" width="200" style="object-fit: cover;"/>
+        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreigakeb3dqxy6y4wtqyi6b42od2bdvfarhsz36wp55na3b6nwlag6u" alt="" width="200" style="object-fit: cover;"/>
+        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreif6ephcnl5pwuhp5pa6ufjtxmkv4jvlvb3ykxaark7h57fb4bchka" alt="" width="200" style="object-fit: cover;"/>
+        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreihms36aawaadeogiliu6nd4fuigyjic6flhka6lykhcjgn3scamvy" alt="" width="200" style="object-fit: cover;"/>
+        <img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k7jpyzyjekw6krtvxxqwmap3/bafkreieqhtx2lbrxhvkm7jkjfl6kgweukjwjyhbrb4u6aetzod6dsrra2m" alt="" width="200" style="object-fit: cover;"/>
 </p>
 
 ------------
 <p>This README file is generated <b>every 10 hours</b>!
-    <br />Last refresh: Monday, December 7 at 2:48 AM GMT+1
+    <br />Last refresh: Tuesday, December 8 at 12:42 AM GMT+1
     <br /><a href="https://medium.com/@th.guibert/how-to-create-a-self-updating-readme-md-for-your-github-profile-f8b05744ca91">Create your own by following this tutorial.</a>
 </p>
 <p><a href="https://github.com/botmaster/botmaster/actions/workflows/main.yaml"><img alt="" src="https://github.com/botmaster/botmaster/actions/workflows/main.yaml/badge.svg" /></a></p>
